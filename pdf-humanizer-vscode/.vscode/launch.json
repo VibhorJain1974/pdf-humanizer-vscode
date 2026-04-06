@@ -1,0 +1,23 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run Humanizer",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/src/main.py",
+            "console": "integratedTerminal",
+            "args": ["--input", "${workspaceFolder}/input.pdf"],
+            "envFile": "${workspaceFolder}/.env"
+        },
+        {
+            "name": "Run Detector Only",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/src/main.py",
+            "console": "integratedTerminal",
+            "args": ["--input", "${workspaceFolder}/input.pdf", "--detect-only"],
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
